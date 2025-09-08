@@ -1,27 +1,27 @@
-# ¡Hola, soy Rafael Cordero! 👋
+# 👋 Hi, I'm Rafael Cordero  
 
-💻 **Estudiante de Ingeniería de Sistemas** en Colombia  
-🚀 Apasionado por la **programación**, la **tecnología** y el **aprendizaje constante**  
-📚 Actualmente aprendiendo **Inglés (A1 → B1)** y fortaleciendo mis habilidades en **POO**, **JavaScript**, **HTML**, **C++** y **Git**.  
-
----
-
-## 🌟 Sobre mí
-- 🎯 Mi objetivo: Convertirme en un desarrollador sólido y creativo.
-- 📖 Me gusta aprender con ejemplos prácticos y luego profundizar en la teoría.
-- 🔍 Buscando siempre mejorar mis hábitos y potenciar mis habilidades.
+💻 **Systems Engineering student** from Colombia  
+🚀 Passionate about **programming**, **technology**, and **continuous learning**  
+📚 Currently improving my **English (A1 → B1)** and strengthening my skills in **OOP**, **JavaScript**, **HTML**, **C++**, and **Git**  
 
 ---
 
-## 🛠 Tecnologías y herramientas
-- **Lenguajes:** JavaScript, C++, HTML, CSS, Python
-- **Herramientas:** Git, GitHub, VS Code, 
+## 🌟 About Me  
+- 🎯 My goal is to become a solid and creative developer  
+- 📖 I enjoy learning with practical examples and then diving deeper into theory  
+- 🔍 Always looking to improve my habits and grow my skills  
 
 ---
 
-## 📫 Cómo contactarme
-- **Email:** corderodrafa@gmail.com 
-- **Discord:** rafaelcd#0639
-- **instagram:** @rafael_cordero1704
+## 🛠 Technologies & Tools  
+- **Languages:** JavaScript, C++, HTML, CSS, Python  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📫 Contact Me  
+- 📧 **Email:** corderodrafa@gmail.com  
+- 💬 **Discord:** rafaelcd#0639  
+- 📷 **Instagram:** [@rafael_cordero1704](https://instagram.com/rafael_cordero1704)  
 
 ---
